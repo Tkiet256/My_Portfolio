@@ -132,7 +132,7 @@ section {
   outline: none;
   border-radius: 50%;   /* cắt ảnh thành hình tròn */
   object-fit: cover;    /* cắt ảnh vừa khung */
-  width: 40vw;
+  width: 30vw;
   animation: floatImage 4s ease-in-out infinite;
   -webkit-animation: floatImage 4s ease-in-out infinite;
 }
